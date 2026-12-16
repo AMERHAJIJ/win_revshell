@@ -18,7 +18,7 @@ import sys
 import threading
 import time
 
-DEFAULT_HOST = "127.0.0.1"
+DEFAULT_HOST = "bore.pub"
 DEFAULT_PORT = 4444
 
 DETACHED_PROCESS = 0x00000008
