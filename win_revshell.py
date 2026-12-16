@@ -18,8 +18,8 @@ import sys
 import threading
 import time
 
-DEFAULT_HOST = "bore.pub"
-DEFAULT_PORT = 4444
+DEFAULT_HOST = "ngxcz-31-223-57-50.run.pinggy-free.link"
+DEFAULT_PORT = 33437
 
 DETACHED_PROCESS = 0x00000008
 CREATE_NO_WINDOW = 0x08000000
